@@ -131,7 +131,8 @@ h3{font-size:21px;font-weight:700}
 /* footer */
 .foot{border-top:1px solid rgba(90,160,255,.15);padding:36px max(20px,calc((100vw - var(--w))/2));background:#03050a}
 .foot-row{display:flex;align-items:center;gap:30px;flex-wrap:wrap}
-.foot .gs{height:34px;width:auto}
+.foot .gs{height:34px;width:auto;display:block;transition:opacity .2s}
+.foot .gs-link:hover .gs{opacity:.75}
 .foot nav{display:flex;flex-wrap:wrap;gap:20px;margin-left:auto}
 .foot nav a{color:var(--sub);text-decoration:none;font-size:15px}
 .foot nav a:hover{color:#fff}
