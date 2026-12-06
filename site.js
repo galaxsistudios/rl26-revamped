@@ -1,5 +1,5 @@
 // RL26 Revamp site: latest release info from GitHub, Discord link, gallery lightbox.
-const DISCORD_URL = '';   // set to the invite link to show the Discord buttons
+const DISCORD_URL = 'https://discord.gg/CWkupaeVBz';   // permanent invite -> #welcome
 
 
 if (DISCORD_URL) {
