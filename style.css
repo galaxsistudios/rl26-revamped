@@ -180,3 +180,9 @@ h3{font-size:21px;font-weight:700}
 .by:hover{color:#fff}
 @media (max-width:1000px){.videos{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:560px){.videos{grid-template-columns:1fr}}
+/* Discord logo (same Font Awesome icon as the launcher): blurple in links, white on the blurple button */
+.discord-link{display:inline-flex;align-items:center;gap:7px}
+.discord-link[hidden]{display:none}
+.dc-ico{width:1.25em;height:1.25em;flex:none;color:#5865f2}
+.btn.discord-link{gap:10px}
+.btn .dc-ico{color:#fff;width:1.4em;height:1.4em}
