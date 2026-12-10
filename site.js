@@ -1,6 +1,23 @@
 // RL26 Revamp site: latest release info from GitHub, Discord link, gallery lightbox.
 const DISCORD_URL = 'https://discord.gg/CWkupaeVBz';   // permanent invite -> #welcome
 
+const REPO = 'galaxsistudios/rl26-revamp-releases';
+
+// Latest release: version + date (falls back to the static text if GitHub can't be reached).
+fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
+  .then(r => r.ok ? r.json() : Promise.reject(r.status))
+  .then(rel => {
+    const date = new Date(rel.published_at).toLocaleDateString(undefined, {day: 'numeric', month: 'long', year: 'numeric'});
+    document.querySelectorAll('[data-version]').forEach(el => el.textContent = `Version ${rel.tag_name.replace(/^v/, '')}`);
+    document.querySelectorAll('[data-date]').forEach(el => el.textContent = `released ${date}`);
+    document.querySelectorAll('[data-notes]').forEach(el => el.href = rel.html_url);
+  })
+  .catch(() => {});
+
+// Launch banner: shown for the launch week only (hidden from data-until, local time, with no redeploy needed).
+document.querySelectorAll('.launch-banner').forEach(el => {
+  if (new Date() < new Date(el.dataset.until + 'T00:00:00')) el.hidden = false;
+});
 
 if (DISCORD_URL) {
   document.querySelectorAll('.discord-link').forEach(a => { a.href = DISCORD_URL; a.hidden = false; });
