@@ -20,7 +20,7 @@ h3{font-size:21px;font-weight:700}
 .skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:#fff;color:#000;padding:8px}
 .eyebrow{text-transform:uppercase;letter-spacing:.18em;font-weight:700;font-size:13px;color:var(--lblue);margin:0 0 10px}
 
-/* launch banner (launch week only, see site.js) */
+/* top banner (time-limited, hidden after data-until, see site.js) */
 .launch-banner{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;padding:10px 20px;
   background:linear-gradient(90deg,#0b3f8f,var(--blue),#0b3f8f);color:#fff;font-size:16px;text-align:center}
 .launch-banner[hidden]{display:none}

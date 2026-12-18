@@ -14,7 +14,7 @@ fetch(`https://api.github.com/repos/${REPO}/releases/latest`)
   })
   .catch(() => {});
 
-// Launch banner: shown by default, hidden from data-until (local time) so it ends with no redeploy needed.
+// Top banner (sale / launch news): shown by default, hidden from data-until (local time) so it ends with no redeploy needed.
 document.querySelectorAll('.launch-banner').forEach(el => {
   if (new Date() >= new Date(el.dataset.until + 'T00:00:00')) el.hidden = true;
 });
